@@ -1,0 +1,31 @@
+body {
+  background-color: #1b2838;
+}
+
+.container {
+  background-color: #2a3f5f;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+h1 {
+  background-color: #171a21;
+  color: #c6d4df;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.card {
+  background-color: #16202d;
+  border: none;
+  color: #c6d4df;
+}
+
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+.highlight {
+  border: 2px solid gold !important;
+}
